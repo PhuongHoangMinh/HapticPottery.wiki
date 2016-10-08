@@ -1,7 +1,7 @@
 Welcome to the HapticPottery wiki!
 The main purpose of this project is to create a haptic pottery demo allowing users to perceive force feedback when editing their own virtual pottery. 
 
-[[HapticPottery/Images/CEM_DEMO.png ]]
+[[Images/CEM_DEMO.png ]]
 
 Reference: 
 [1] Gabjong Han, Joongchul Kim, and Seungmoon Choi, “Virtual Pottery Modeling with Force Feedback Using Cylindrical Element Method,” In Proceedings of the International Conference On Next-Generation Computing (ICON-C), pp. 125-129, 2007.
